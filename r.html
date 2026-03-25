@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="r.css" />
+  </head>
+  <body id="body">
+    <div class="div_1">
+      <img
+        onclick="nightMode()"
+        class="moon"
+        src="Assets/icons/moon.svg"
+        alt="moon image"
+      />
+      <input
+        id="submit"
+        onclick="dayMode()"
+        class="submit"
+        type="submit"
+        value="Resume"
+      />
+    </div>
+    <h1 class="resume_name">Willy Fontenelle</h1>
+    <h3 class="designer_dev">Designer and developer</h3>
+    <p class="p_2">
+      I am passionate about how design and technology come <br />
+      together, especially involving design systems in digital products.
+    </p>
+    <div class="social_icons">
+      <img src="Assets/icons/linkedin.svg" alt="linkedin image" />
+      <img src="Assets/icons/github.svg" alt="github image" />
+      <img src="Assets/icons/behance.svg" alt="behance image" />
+      <img src="Assets/icons/medium.svg" alt="medium image" />
+      <br />
+    </div>
+    <img
+      class="image"
+      src="Assets/images/profile.jpg.png"
+      alt="profile image"
+    />
+    <script>
+      function nightMode() {
+        document.getElementById("body").classList.toggle("night-mode");
+        document.getElementById("h1").classList.toggle("night-mode");
+        document
+          .getElementById("designer_dev")
+          .classList.toggle("night-mode-designer_dev");
+      }
+    </script>
+  </body>
+</html>
